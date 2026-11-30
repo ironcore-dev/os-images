@@ -7,9 +7,6 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.5.0'
         - 'docker/login-action@v4.8.0'
-    '.github/workflows/reuse.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'fsfe/reuse-action@v5.0.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -26,8 +23,3 @@ dependencies:
         commit: 'sha1-8aa5831fb8d48d8f76594c7ddde61ae58019f550'
         owner_id: 5429470
         repo_id: 287743349
-    'fsfe/reuse-action@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-bb774aa972c2a89ff34781233d275075cbddf542'
-        owner_id: 27927890
-        repo_id: 244390200
